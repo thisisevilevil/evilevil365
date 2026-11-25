@@ -34,7 +34,7 @@ Here's the scenario I keep running into:
 2. The IT Admin now assumes that every policy deployed from Intune will automatically win over any Group Policy that's configured for the same thing.
 3. Nobody cleans up the GPOs, because "it doesn't matter anyway, Intune wins".
 
-The problem is step 2. MDMWinsOverGP does **not** cover every setting in Intune.
+The problem main problem is step 2. MDMWinsOverGP does **not** cover every setting in Intune.
 
 To be fair to the IT Admins who fell into this trap, it hasn't always been obvious. For a long time the documentation didn't spell out the limitations, and the name of the setting itself pretty much tells you "MDM wins over GP". No asterisk. So it's no wonder that a lot of us read it as a global switch. Many of the environments I see today had MDMWinsOverGP enabled years ago, based on that understanding, and it has never been revisited since.
 
@@ -61,8 +61,9 @@ The Policy CSP is big, but a lot of the things we configure in Intune are delive
 * **PassportForWork CSP:** Windows Hello for Business
 * **LAPS CSP:** Windows LAPS
 * **AppLocker / ApplicationControl CSP:** App control policies
+* **WiFi CSP and WiredNetwork CSP:** Wireless and wired (802.1X) network profiles, the Intune equivalent of the *Wireless Network (IEEE 802.11) Policies* and *Wired Network (IEEE 802.3) Policies* in Group Policy
 
-Many of these are exactly the kind of security settings you'd typically find in a "baseline" GPO that has been linked to the workstations OU for the last 10 years. And many of the profiles you create in Intune, such as the Endpoint Security profiles, are built on top of these CSPs, not (only) the Policy CSP. As an admin looking at a profile in the Intune portal, it's not obvious which CSP is doing the work behind the scenes.
+Many of these are exactly the kind of security settings you'd typically find in a "baseline" GPO that has been linked to the workstations OU for the last 10-20 years. And many of the profiles you create in Intune, such as the Endpoint Security profiles, are built on top of these CSPs, not (only) the Policy CSP. As an admin looking at a profile in the Intune portal, it's not obvious which CSP is doing the work behind the scenes.
 
 So you enable MDMWinsOverGP, you deploy your shiny new Firewall or BitLocker profile from Intune, and you still have the old GPO applying to the same devices. Who wins? It depends. And that's the problem.
 
