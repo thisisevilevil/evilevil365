@@ -36,7 +36,7 @@ Here's the scenario I keep running into:
 2. The IT Admin now assumes that every policy deployed from Intune will automatically win over any Group Policy that's configured for the same thing.
 3. Nobody cleans up the GPOs, because "it doesn't matter anyway, Intune wins".
 
-The problem main problem is step 2. MDMWinsOverGP does **not** cover every setting in Intune.
+The main problem is step 2. MDMWinsOverGP does **not** cover every setting in Intune.
 
 To be fair to the IT Admins who fell into this trap, it hasn't always been obvious. For a long time the documentation didn't spell out the limitations, and the name of the setting itself pretty much tells you "MDM wins over GP". No asterisk. So it's no wonder that a lot of us read it as a global switch. Many of the environments I see today had MDMWinsOverGP enabled years ago, based on that understanding, and it has never been revisited since.
 
