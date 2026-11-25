@@ -16,6 +16,8 @@ If you've been working with Intune for a while, especially in environments that 
 
 Except it's not. In this blog post I want to go through the common misconceptions about this setting, why it doesn't cover nearly as much as many IT Admins think it does, and why I think, in most cases, it's masking a problem instead of solving it.
 
+![MDMWinsOverGP](/assets/images/2026-11-21-MDMWinsOverGP/Thumbnail.png?raw=true "MDMWinsOverGP doesn't win as often as you think")
+
 ## What is MDMWinsOverGP?
 
 MDMWinsOverGP is a setting in the [ControlPolicyConflict area of the Policy CSP](https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-controlpolicyconflict). In Intune you'll find it in the Settings Catalog under **Control Policy Conflict > MDM Wins Over GP**:
