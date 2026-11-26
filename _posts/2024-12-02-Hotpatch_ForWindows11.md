@@ -4,10 +4,10 @@ date: 2024-12-02
 categories:
   - Windows 11
 tags:
-  - Windows 11
-  - Hotpatch
-  - Rebootless updates
   - Intune
+  - Windows 11
+  - Windows Update
+  - Hotpatch
   - Security
 ---
 

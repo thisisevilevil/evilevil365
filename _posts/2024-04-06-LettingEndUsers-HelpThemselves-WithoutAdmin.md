@@ -5,10 +5,11 @@ categories:
   - Intune Configuration Profiles
   - User self-service
 tags:
-  - Visual Studio code update
-  - Office Language pack
-  - Office display language
-  - Let users change system time
+  - Intune
+  - Configuration Profiles
+  - Self-Service
+  - Microsoft 365 Apps
+  - Visual Studio Code
 ---
 
 Did you know there is some cool settings in Settings catalog to make things much easier for your end users and your self as an IT Admin? There is a few settings that you can enable to let users perform actions on their devices, that usually require administrator rights. Sounds too good to be true? Well read here and find out :)

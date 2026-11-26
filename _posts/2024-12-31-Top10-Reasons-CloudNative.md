@@ -5,12 +5,11 @@ categories:
   - Intune
   - Autopilot
 tags:
-  - Cloud Native
+  - Intune
   - Autopilot
-  - PxE Boot
-  - OS Imaging
-  - Old school deployment
-  - Modern device management
+  - Cloud Native
+  - OS Deployment
+  - Modern Management
 ---
 
 2024 is coming to an end, and what a year it has been for Microsoft and Intune. Not only did we get a new version of autopilot but Intune and management of macOS devices also received a whole lot of love. We also got a whole heap of new features and lots of improvements in general.

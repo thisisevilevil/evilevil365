@@ -5,10 +5,9 @@ categories:
   - Windows 11
 tags:
   - Intune
-  - Old Hardware
   - Windows 11
-  - YOLO Windows 11
-  - Force Windows 11 Upgrade
+  - Feature Updates
+  - Unsupported Hardware
 ---
 
 Are you looking to upgrade your ancient and seemingly unsupported hardware to Windows 11 using Microsoft Intune? Well look no further, you have come to the right place.

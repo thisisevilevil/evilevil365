@@ -5,9 +5,10 @@ categories:
   - Remediations
   - Intune
 tags:
-  - Teams Classic cleanup
-  - Teams Cleanup script
-  - Security vulnerability
+  - Intune
+  - Remediations
+  - Microsoft Teams
+  - Security
 ---
 
 I have been assisting a customer cleaning up some old apps visible in their Defender security portal -> Security recommendations. You are probably aware that there's mostly always vulnerable apps in your organisation where CVE's has been located with variying severity. Teams Classic is one of those vulnerable apps that will commonly popup in there, and it doesn't receive updates anymore, so it needs to be dealt with.

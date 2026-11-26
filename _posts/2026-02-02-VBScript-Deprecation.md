@@ -4,8 +4,9 @@ date: 2026-02-03
 categories:
   - VBScript
 tags:
-  - VBScript Deprecation
-  - VBScript out of support
+  - Windows 11
+  - VBScript
+  - Deprecation
 ---
 
 I recently noticed that my **AMD X870 chipset drivers** had been stuck “installing” via AMDs auto-updater for *weeks*—yet never actually finishing.

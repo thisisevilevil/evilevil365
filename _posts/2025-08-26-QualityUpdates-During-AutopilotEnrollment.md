@@ -4,10 +4,11 @@ date: 2025-08-26
 categories:
   - Intune
 tags:
+  - Intune
   - Autopilot
-  - Quality updates during ESP
-  - Cumulative Updates during ESP
-  - Updates during ESP
+  - Enrollment Status Page
+  - Windows Update
+  - Quality Updates
 ---
 
 UPDATE 10th of September 2025: Looks like it's being rolled back (again).

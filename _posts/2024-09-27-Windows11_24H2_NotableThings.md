@@ -4,10 +4,11 @@ date: 2024-09-27
 categories:
   - Windows 11
 tags:
+  - Windows 11
   - Windows 11 24H2
-  - Windows 11 Feature Update
-  - Windows 11 Cumulative Update
-  - 7zip
+  - Feature Updates
+  - Quality Updates
+  - 7-Zip
   - WinRAR
 ---
 

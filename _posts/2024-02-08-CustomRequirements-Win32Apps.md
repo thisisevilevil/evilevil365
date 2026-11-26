@@ -4,9 +4,9 @@ date: 2024-08-02
 categories:
   - Intune
 tags:
-  - Win32 apps
   - Intune
-  - Custom Requirements
+  - Win32 Apps
+  - Requirement Rules
   - PowerShell
 ---
 

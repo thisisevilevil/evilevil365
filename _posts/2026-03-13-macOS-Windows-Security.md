@@ -6,8 +6,8 @@ categories:
 tags:
   - macOS
   - Windows
-  - Endpoint Management
-  - Security Best Practices
+  - Security
+  - Best Practices
   - Process
 ---
 

@@ -4,8 +4,9 @@ date: 2025-02-04
 categories:
   - Intune
 tags:
-  - Cumulative Updates
-  - Cumulative Preview Updates
+  - Intune
+  - Windows Update
+  - Quality Updates
   - Optional Updates
   - Patch Tuesday
 ---

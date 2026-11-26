@@ -4,11 +4,11 @@ date: 2026-06-07
 categories:
   - Intune
 tags:
-  - Autopatch
+  - Intune
   - Windows Autopatch
-  - Windows Patching
-  - Staggered rollout
-  - ring rollout
+  - Windows Update
+  - Patch Management
+  - Deployment Rings
 ---
 Here is one of those consultant secrets: when we make changes, we do not YOLO-roll out an app, policy, or script to every device at once. We also do not want a static Entra group manually maintained by one person, where half the devices are stale anyway. When Autopatch launched, I quickly noticed its ring system. You can create multiple rings and let Autopatch distribute devices dynamically based on percentages you define as IT admin.
 

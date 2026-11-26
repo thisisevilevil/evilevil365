@@ -4,10 +4,12 @@ date: 2024-05-09
 categories:
   - Intune
 tags:
-  - Bugs and Limitations
-  - Configuration Profile
+  - Intune
+  - Configuration Profiles
   - Group Policy
   - Site to Zone Assignment
+  - Known Issues
+  - Troubleshooting
 ---
 
 So here I am on a bank holiday in Denmark, helping a customer migrate old group policies into Intune. Everything is going fine, until I get to their Internet Explorer Policy. They have a whopping 410 entries in the [Site to Zone assignment list](https://learn.microsoft.com/en-us/deployedge/per-site-configuration-by-policy#windows-security-zones).

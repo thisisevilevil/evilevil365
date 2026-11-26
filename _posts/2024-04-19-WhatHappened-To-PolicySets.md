@@ -4,9 +4,10 @@ date: 2024-04-19
 categories:
   - Microsoft Intune
 tags:
+  - Intune
   - Policy Sets
-  - Device Filters
-  - Grouping, Targetting, Filtering
+  - Assignment Filters
+  - Assignments
 ---
 
 If you have been using Intune for a few years, I'm sure you at the very least have noticed the [Policy Sets](https://learn.microsoft.com/en-us/mem/intune/fundamentals/policy-sets) in Intune. It's one of those features that's been in preview forever. You might also be one of those who actually use policy sets.

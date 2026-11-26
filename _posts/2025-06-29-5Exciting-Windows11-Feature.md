@@ -4,11 +4,11 @@ date: 2025-06-29
 categories:
   - Windows11
 tags:
-  - Windows 11 new features
+  - Windows 11
   - Windows 11 25H2
-  - Local Administrator protection
-  - Quick Machine Recovery (QMR)
-  - PinGeneration
+  - Administrator Protection
+  - Quick Machine Recovery
+  - Taskbar
   - PC Migration
  
 ---

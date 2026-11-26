@@ -4,10 +4,12 @@ date: 2026-05-29
 categories:
   - Intune
 tags:
-  - YellowKey mitigation
-  - YellowKey vulnerability
-  - BitLocker vulnerability
-  - Remediation
+  - Intune
+  - BitLocker
+  - YellowKey
+  - Vulnerability
+  - Remediations
+  - Security
 ---
 
 **UPDATE 22nd of June 2026: The yellowkey vulnerability has been resolved in the June 2026 patch. The remediation shared in this blog post is no longer needed. [Source](https://www.bleepingcomputer.com/news/microsoft/microsoft-patches-yellowkey-greenplasma-miniplasma-zero-days/)**

@@ -4,8 +4,8 @@ date: 2024-07-14
 categories:
   - Intune
 tags:
-  - ProActive Remediations
-  - Remediation
+  - Intune
+  - Remediations
   - PowerShell
 ---
 

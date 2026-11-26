@@ -4,10 +4,12 @@ date: 2026-02-27
 categories:
   - EPM
 tags:
-  - Microsoft Intune
-  - Endpoint Management
-  - Microsoft EPM
-  - Disk space management
+  - Intune
+  - Intune Suite
+  - Endpoint Privilege Management
+  - MSI
+  - Disk Space
+  - Troubleshooting
 ---
 
 I recently faced an issue at one of my customers where a smaller amount of users reported they had no free disk space, even though they barely had any apps installed or documents stored locally.

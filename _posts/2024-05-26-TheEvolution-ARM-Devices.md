@@ -4,14 +4,12 @@ date: 2024-05-26
 categories:
   - Hardware
 tags:
-  - ARM CPU
-  - ARM Devices
-  - x64-x86
+  - Intune
+  - Hardware
+  - ARM
   - Intel
   - AMD
-  - Qualcomm
-  - Snapdragon
-  - Microsoft Intune
+  - Qualcomm Snapdragon
 ---
 
 If you had asked me 10 years ago if ARM-based devices would ever go mainstream for Laptops I would probably say "Never - They are only good for tablets and mobile phones!". Fast forward a few years, and now the outlook for the future regarding hardware in end-user compute has been turned on it's head, due to the progress made in the ARM space, primarily by the people at Apple and Qualcomm. [Apple released their own CPUs back in 2020](https://www.apple.com/newsroom/2020/11/apple-unleashes-m1/) based on ARM, while Qualcomm has been on the market for a while with a large market share in the smartphone industry.

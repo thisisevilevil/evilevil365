@@ -4,10 +4,10 @@ date: 2025-01-18
 categories:
   - Feature Updates
 tags:
-  - Feature Update issue
   - Windows 11 24H2
+  - Feature Updates
   - Known Issues
-  - RSAT Tools
+  - RSAT
 ---
 
 Windows 11 24H2 is a major feature update with lots of new features. But such a major feature update is also bound to cause some hiccups. As of this blog posts date there is a total of [13 known issues](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2) logged on Microsofts website, where arguably the most impactful is the [Easy Anti-Cheat issues](https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#263msgdesc) which lots of games use.

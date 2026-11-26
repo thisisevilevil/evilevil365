@@ -4,9 +4,11 @@ date: 2026-01-22
 categories:
   - Intune
 tags:
-  - Windows Updates
-  - January 2026-01 Out-of-Band patch
+  - Intune
+  - Windows Update
+  - Out-of-Band Updates
   - Company Portal
+  - Known Issues
 ---
 
 This suddenly came up out of the blue: installing or offering Windows updates manually via Intune and the Company Portal.

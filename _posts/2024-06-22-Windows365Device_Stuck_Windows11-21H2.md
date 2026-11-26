@@ -8,6 +8,7 @@ tags:
   - Windows 365
   - Windows 11
   - Feature Updates
+  - Troubleshooting
 ---
 
 A while back I had an issue at one of my customers, where around ~600 Windows 365 PCs was unable to complete an inplace upgrade. After trying to manually apply the Windows 11 22H2 at the time, we found in the log files that something was causing a blue screen upon the first bootup on Windows 11 22H2, prompting the device to rollback to WIndows 11 21H2.

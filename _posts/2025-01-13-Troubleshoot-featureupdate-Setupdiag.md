@@ -5,8 +5,9 @@ categories:
   - Intune
   - Troubleshooting
 tags:
-  - Feature Update Issues
-  - Windows 11 feature updates
+  - Intune
+  - Feature Updates
+  - Troubleshooting
   - SetupDiag
   - Remediations
 ---

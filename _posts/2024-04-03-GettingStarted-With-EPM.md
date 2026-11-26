@@ -5,10 +5,9 @@ categories:
   - Microsoft Intune Suite
   - Getting Started
 tags:
-  - EPM
-  - Endpoint Privilege Manager
-  - PAM Solution
-  - Local Administrator
+  - Intune Suite
+  - Endpoint Privilege Management
+  - Local Admin
   - Endpoint Security
 ---
 

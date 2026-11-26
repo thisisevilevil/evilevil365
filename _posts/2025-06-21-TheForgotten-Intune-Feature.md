@@ -4,11 +4,10 @@ date: 2025-06-21
 categories:
   - Intune
 tags:
-  - Update available apps
-  - Update available applications
-  - Application assignments
-  - Allow available uninstall
-  - Auto update available apps
+  - Intune
+  - App Management
+  - Available Apps
+  - Assignments
 ---
 
 What if I told you there’s a feature in Intune that lets you automatically update apps installed by users as *Available* via the Company Portal? Some of you might say this feature doesn’t exist, while others might say you don’t care. In my experience, I’ve seen almost no companies using this feature — well, except for one: [Robopack](https://robopack.com/), who is currently transforming automatic app management as we speak.

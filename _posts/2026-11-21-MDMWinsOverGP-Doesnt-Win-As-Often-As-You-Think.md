@@ -4,12 +4,14 @@ date: 2026-11-21
 categories:
   - Intune
 tags:
+  - Intune
   - MDMWinsOverGP
   - Group Policy
   - Policy CSP
-  - Policy conflicts
+  - Policy Conflicts
   - Co-management
-  - Intune
+  - Best Practices
+  - Process
 ---
 
 If you've been working with Intune for a while, especially in environments that are moving away from Active Directory and Group Policy, chances are you've come across the setting **MDMWinsOverGP**. It's often one of the first settings that gets deployed in a migration project, and I get why. On paper it sounds like the perfect safety net: "If Group Policy and Intune disagree, Intune wins". Done, problem solved.

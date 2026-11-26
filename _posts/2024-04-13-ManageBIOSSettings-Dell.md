@@ -5,10 +5,11 @@ categories:
   - Dell
   - BIOS
 tags:
-  - Randomize BIOS Password
-  - Manage BIOS Password
-  - Manage BIOS Settings
-  - Endpoint Security
+  - Intune
+  - Dell
+  - BIOS
+  - BIOS Password
+  - Security
 ---
 
 A new feature has been added to Intune where we now natively can manage the BIOS Settings on Dell Devices whilst also randomizing and managing the BIOS Password. This is great on so many levels, because:

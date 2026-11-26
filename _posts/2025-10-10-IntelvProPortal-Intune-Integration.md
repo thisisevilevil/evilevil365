@@ -4,10 +4,11 @@ date: 2025-10-08
 categories:
   - Intune
 tags:
+  - Intune
+  - Hardware
   - Intel vPro
-  - vPro Integration Intune
   - Intel AMT
-  - Intel Cira
+  - Intel CIRA
 ---
 
 Intel vPro and Intel AMT (Active Management Technology) are probably some of the most overlooked features in enterprises. It also seems like many companies purchase Intel vPro–capable devices without actually activating or using the features. Why is that? A combination of lack of awareness, lack of documentation, complexity—and perhaps a hint of paranoia due to some old articles suggesting that the CIA, NSA, and aliens from outer space have backdoors into Intel AMT.

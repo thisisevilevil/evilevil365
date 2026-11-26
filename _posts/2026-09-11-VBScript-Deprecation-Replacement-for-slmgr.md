@@ -5,11 +5,13 @@ categories:
   - Windows
   - Intune
 tags:
-  - VBScript
-  - PowerShell
-  - Activation
-  - slmgr
+  - Intune
   - Windows 11
+  - VBScript
+  - Deprecation
+  - PowerShell
+  - Windows Activation
+  - slmgr
 ---
 
 If your organization still uses `slmgr.vbs` to activate Windows, check product keys, or read licensing status, you should start planning the change now.

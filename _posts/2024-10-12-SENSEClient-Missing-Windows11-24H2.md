@@ -5,9 +5,11 @@ categories:
   - Intune
   - Windows 11 24H2
 tags:
+  - Intune
+  - Windows 11 24H2
+  - Microsoft Defender for Endpoint
   - SENSE Client
-  - Windows Defender
-  - Microsoft MDE
+  - Known Issues
   - Security
 ---
 

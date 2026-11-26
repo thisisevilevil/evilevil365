@@ -4,11 +4,10 @@ date: 2026-09-17
 categories:
   - Intune
 tags:
-  - EPM
-  - Microsoft EPM
+  - Intune
+  - Intune Suite
   - Endpoint Privilege Management
   - Software Inventory
-  - Intune
 ---
 
 If you're managing Microsoft Endpoint Privilege Management (EPM) with Intune, the agent version is one of those values that is useful to report on and include in your software inventory.

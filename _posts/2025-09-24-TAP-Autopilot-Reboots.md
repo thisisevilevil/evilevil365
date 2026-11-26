@@ -4,9 +4,9 @@ date: 2025-09-24
 categories:
   - Intune
 tags:
+  - Intune
+  - Autopilot
   - Temporary Access Pass
-  - TAP
-  - Autopilot with TAP
   - MFA
 ---
 

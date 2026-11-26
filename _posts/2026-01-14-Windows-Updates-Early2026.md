@@ -4,9 +4,10 @@ date: 2026-01-14
 categories:
   - Intune
 tags:
-  - Windows Updates
   - Intune
-  - Updates during ESP
+  - Windows Update
+  - Quality Updates
+  - Enrollment Status Page
 ---
 
 It's early 2026, our hangovers have barely passed, but life must go on. Microsoft is off to an early and great start in 2026 with some great new changes.

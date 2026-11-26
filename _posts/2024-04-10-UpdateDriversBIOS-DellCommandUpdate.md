@@ -4,11 +4,12 @@ date: 2024-04-10
 categories:
   - Dell
 tags:
-  - Update drivers
-  - Update BIOS
-  - Update Firmware
-  - Endpoint Security
-  - Import ADMX Templates
+  - Intune
+  - Dell
+  - Drivers and Firmware
+  - BIOS
+  - ADMX
+  - Patch Management
 ---
 
 This topic is not sexy at all to talk about in IT, but it is nonetheless getting more important for security reasons, due to the many security updates now included in BIOS, Driver and firmware updates in newer times.

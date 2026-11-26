@@ -4,10 +4,8 @@ date: 2026-07-18
 categories:
   - Intune
 tags:
-  - SSO
-  - Single-Sign On
-  - DMA
-  - Digital Market Acts
+  - Single Sign-On
+  - Digital Markets Act
   - Microsoft 365
 ---
 

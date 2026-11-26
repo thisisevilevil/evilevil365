@@ -4,13 +4,13 @@ date: 2026-09-27
 categories:
   - Lenovo
 tags:
-  - Update drivers
-  - Update BIOS
-  - Update Firmware
-  - Endpoint Security
-  - Import ADMX Templates
-  - Lenovo Commercial Vantage
   - Intune
+  - Lenovo
+  - Lenovo Commercial Vantage
+  - Drivers and Firmware
+  - BIOS
+  - ADMX
+  - Patch Management
 ---
 
 A while back I wrote a blog post about how to [Update Dell devices with Dell Command Update using Intune]({% post_url 2024-04-10-UpdateDriversBIOS-DellCommandUpdate %}), and it turned out to be one of the most read posts on this blog. Every now and then I get the question: "That's great, but what if we are running Lenovo devices?" - So here we go. In this blog post we will go through how to manage driver and BIOS updates on Lenovo devices, using Lenovo's own tool, Lenovo Commercial Vantage, deployed and managed with Intune.

@@ -5,12 +5,11 @@ categories:
   - Windows 11
 tags:
   - Windows 11 24H2
-  - Feature Update stuck
-  - Feature Update Error
-  - Recovery Partition not working
-  - EFI Partition full
-  - ESP Partition full
-  - We couldn't update the system reserved partition
+  - Feature Updates
+  - Troubleshooting
+  - Known Issues
+  - EFI System Partition
+  - Recovery Partition
 ---
 
 I was recently engaged with a customer whose devices were failing to upgrade to Windows 11 24H2, showing the error: "We couldn't update the system reserved partition." Coincidentally, they also reported that when using "wipe" on some devices via Intune, they sometimes encountered the classic error: "Could not find the recovery environment."

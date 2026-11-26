@@ -4,10 +4,13 @@ date: 2025-08-19
 categories:
   - Intune
 tags:
-  - Microsoft Edge Outdated
-  - WebView2 outdated
-  - Teams WebView issue
-  - Outlook webview issue
+  - Intune
+  - Autopilot
+  - Microsoft Edge
+  - WebView2
+  - Microsoft Teams
+  - Outlook
+  - Known Issues
 ---
 
 If you are using Autopilot and re-using the image from your OEM, you are already doing it right. It doesn't mean all your problems will go away, it's just different kind of problems. I have been dealing with this issue for a few months, hoping it would go away by itself, but maybe I was naive, hence this blog post.
