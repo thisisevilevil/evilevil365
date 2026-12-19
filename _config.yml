@@ -20,10 +20,11 @@ twitter_username: thisisevilevil
 github_username: thisisevilevil
 minimal_mistakes_skin: neon
 search: true
+enable_copy_code_button: true
 
 # Build settings
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes@4.24.0
+remote_theme: mmistakes/minimal-mistakes@4.28.1
 
 # Outputting
 permalink: /:categories/:title/
