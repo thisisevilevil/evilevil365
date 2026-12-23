@@ -30,7 +30,7 @@ So we did what everyone does:
 
 Nothing worked.
 
-I've worked on plenty of these issues before, and there's a plethora of ways a device can be blocked from enrolling into Intune. But a device that's convinced it's already enrolled, while being nowhere to be found in the portal? That was a new one.
+I've worked on plenty of these issues before, and there's a plethora of ways a device can be blocked from enrolling into Intune. But a device that's convinced it's already enrolled, while being nowhere to be found in the portal? That's not normal, unless someone manually had deleted it or similar.
 
 ## The support ticket
 
