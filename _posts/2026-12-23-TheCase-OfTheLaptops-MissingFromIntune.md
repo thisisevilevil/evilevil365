@@ -45,12 +45,12 @@ I finally sat down with Claude and the same bundle of logs, went back and forth 
 From there, it went like this:
 
 1. Intune sync depends on a service called `dmwappushservice`.
-2. That service was hanging on startup, because it was waiting for another service: `SmsRouter`.
+2. That service was hanging on startup. Everything pointed to it waiting for another service: `SmsRouter`.
 3. `SmsRouter` couldn't start, because it was denied access to its own folder.
 
 Yes, SMS. As in text messages. These laptops couldn't talk to Intune because the Windows SMS service was locked out of its own mailbox.
 
-The fun part: Windows doesn't list `SmsRouter` as a dependency of `dmwappushservice` anywhere. It just quietly waits 5 minutes for it, and then gives up??
+The fun part: Windows doesn't list `SmsRouter` as a dependency of `dmwappushservice` anywhere. It just seems to quietly wait 5 minutes for it, and then give up??
 
 The folder is `C:\ProgramData\Microsoft\SmsRouter\MessageStore`, and only Administrators had access to it. We gave the service its access back, and the first laptop came back to life. Then another. We've fixed more than 15 of them so far.
 
