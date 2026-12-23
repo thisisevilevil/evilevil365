@@ -50,6 +50,8 @@ From there, it went like this:
 
 Yes, SMS. As in text messages. These laptops couldn't talk to Intune because the Windows SMS service was locked out of its own mailbox.
 
+The fun part: Windows doesn't list `SmsRouter` as a dependency of `dmwappushservice` anywhere. It just quietly waits 5 minutes for it, and then gives up??
+
 The folder is `C:\ProgramData\Microsoft\SmsRouter\MessageStore`, and only Administrators had access to it. We gave the service its access back, and the first laptop came back to life. Then another. We've fixed more than 15 of them so far.
 
 ## So who changed the locks?
