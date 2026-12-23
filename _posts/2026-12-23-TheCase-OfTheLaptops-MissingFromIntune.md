@@ -118,6 +118,6 @@ Then give the device a reboot and check if it syncs.
 * **Never point `takeown /r` or `icacls /t` at a folder that might contain links.** Use `rd /s /q` to delete it instead, since it removes the links without following them.
 * **"No major changes" doesn't mean no changes.** Sometimes the change is a scheduled script nobody thinks about anymore. Including the person who wrote it.
 
-The script has been fixed, and I've had a stern talk with the author.
+The script has been paused until it learns to behave, and I've had a stern talk with the author.
 
 That's all for now folks. Now go check your cleanup scripts! :)
