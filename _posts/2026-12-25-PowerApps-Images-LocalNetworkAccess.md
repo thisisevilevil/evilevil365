@@ -31,7 +31,7 @@ A HAR trace confirmed it: every image request failed with status 0, no DNS looku
 
 ## What changed: Local Network Access
 
-Starting with **Edge 143** (Chrome 142), Chromium enforces **Local Network Access (LNA)**. A public website can no longer quietly make requests to private IP ranges or localhost. It needs permission from the user, or an exception from the admin. Firefox has the same feature, and it's on by default since Firefox 153. We reproduced the issue in Firefox as well, so this isn't an Edge thing.
+[Starting with **Edge 143** (Chrome 142)](https://learn.microsoft.com/en-us/deployedge/ms-edge-local-network-access), Chromium enforces **Local Network Access (LNA)**. A public website can no longer quietly make requests to private IP ranges or localhost. It needs permission from the user, or an exception from the admin. Firefox has the same feature, and it's on by default since Firefox 153. We reproduced the issue in Firefox as well, so this isn't an Edge thing.
 
 From the browser's point of view, `apps.powerapps.com` is a public website, and the image server is on the local network. Blocked.
 
