@@ -231,7 +231,7 @@ Configure the settings you need, and assign the policy to your devices.
 >Some of the settings are for running Claude through a third-party provider, and can switch the app over to that mode. Read the help text on each setting before you configure it.
 {: .notice--warning}
 
-These are some of the policies I recommend going through with your security team:
+These are some of the policies I recommend going through:
 
 | Setting in Intune | Policy key | What it controls |
 | --- | --- | --- |
