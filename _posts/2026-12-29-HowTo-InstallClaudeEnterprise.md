@@ -113,7 +113,7 @@ Head on over to [Anthropic's deployment page](https://support.claude.com/en/arti
 
 Save it as `Claude.msix` in the same folder as the script, as that's the file name the script is looking for.
 
-**Why not let the script download it during installation?** You can, and it saves you from maintaining the package. But at the time of writing the MSIX is around 300 MB, and if every device downloads it straight from the internet, you bypass your Delivery Optimization policies. For most environments, you will want the MSIX inside the package to save precious bandwidth.
+**Why not let the script download it during installation?** You can, and it saves you from maintaining the package. But at the time of writing the MSIX is around 300 MB, and if every device downloads it straight from the internet, you bypass your Delivery Optimization policies. For most environments, you will want the MSIX inside the package to save precious WAN bandwidth.
 
 >Anthropic also provides [their own Intune scripts](https://downloads.claude.ai/releases/enterprise/intune/Claude-Intune-README.md), which can do either. They are worth a look for more advanced install scenarios.
 {: .notice--info}
